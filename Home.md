@@ -1,1 +1,1 @@
-Welcome to the timer wiki!
+For support, please email the address associated with the application on the iOS App Store or Google Play Store.
