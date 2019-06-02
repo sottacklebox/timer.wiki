@@ -6,6 +6,8 @@ Please read these terms and conditions ("terms", "terms and conditions") careful
 
 We will provide their services to you, which are subject to the conditions stated below in this document. Every time you use this application, use its services or make a purchase, you accept the following conditions. This is why we urge you to read them carefully.
 
+This service is provided by us at no cost and is intended for use as is. There is no warranty or guarantee of performance.
+
 ## Privacy Policy
 
 Before you continue using our application we advise you to read our [privacy policy](https://github.com/sottacklebox/timer/wiki/Privacy-Policy) regarding our user data collection. It will help you better understand our practices.
