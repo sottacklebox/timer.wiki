@@ -24,6 +24,9 @@ By using this application, you agree that the laws of the The State of Washingto
 
 Any dispute related in any way to your visit to this application or to products you use from us shall be arbitrated by state or federal court in The State of Washington and you consent to exclusive jurisdiction and venue of such courts.
 
+## Indemnity 
+You agree to indemnify and keep us indemnified against any claim, action, suit or proceeding brought or threatened to be brought against us which is caused by or arising out of (a) your use of this application, (b) any other party’s use of this application using your user ID, verification PIN and/or any identifier (c) your breach of any of these Terms and Conditions of Use, and to pay us damages, costs and interest in connection with such claim, action, suit or proceeding.
+
 ## Comments, Reviews, and Emails
 
 Visitors may post content as long as it is not obscene, illegal, defamatory, threatening, infringing of intellectual property rights, invasive of privacy or injurious in any other way to third parties. Content has to be free of software viruses, political campaign, and commercial solicitation.
